@@ -20,6 +20,12 @@ jwt:
   # 密钥优先取自环境变量 JWT_SECRET，缺失时回落到开发默认值（上线务必配置强随机值）
   secret: ${JWT_SECRET:attendance-saas-dev-secret-key-2026-please-change}
 
+attendance:
+  # 固定班次（BR-02）：上班 09:00 后记为迟到，下班 18:00 前记为早退
+  shift:
+    start: ${ATTENDANCE_SHIFT_START:09:00}
+    end: ${ATTENDANCE_SHIFT_END:18:00}
+
 mybatis-plus:
   mapper-locations: classpath*:/mapper/**/*.xml
   global-config:
