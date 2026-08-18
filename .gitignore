@@ -1,0 +1,25 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets (keep .env.example tracked)
+.env
+*.local
+
+# Node (if frontend ever nested here)
+node_modules/
+dist/
