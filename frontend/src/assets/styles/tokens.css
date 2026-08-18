@@ -1,0 +1,53 @@
+/* 设计令牌（金系主题，对齐 Ardot 设计稿 / 代码计划 §0.2） */
+:root {
+  /* 品牌主色 */
+  --brand: #F4AF1B;
+  --brand-hover: #DA9A10;
+  --brand-tint: #FDF3DC;
+
+  /* 辅助色 */
+  --gold: #FFD55A;
+  --green: #66D47E;
+
+  /* 背景 / 表面 / 边框 */
+  --bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --border: #EFE9DE;
+
+  /* 文字 */
+  --text-1: #2B2722;
+  --text-2: #6E665B;
+  --text-3: #A89E8E;
+
+  /* 语义色 */
+  --success: #2FA95B;        --success-bg: #E8F7EE;
+  --danger: #E8554E;        --danger-bg: #FCEAE9;
+  --warning: #FF7D00;       --warning-bg: #FDF0DC;
+  --disabled: #A89E8E;      --disabled-bg: #F2EFE9;
+
+  /* 圆角 */
+  --radius-card: 14px;
+  --radius-btn: 8px;
+  --radius-pill: 999px;
+
+  /* 阴影 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+  /* 间距基准 */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --sp-6: 24px; --sp-8: 32px; --sp-12: 48px;
+
+  /* 布局 */
+  --sidebar-w: 220px;
+  --content-max: 1280px;
+
+  /* Element Plus 主色覆盖（使原生组件贴合金系） */
+  --el-color-primary: #F4AF1B;
+  --el-color-primary-light-3: #F8C75E;
+  --el-color-primary-light-5: #FBD98C;
+  --el-color-primary-light-7: #FCE9BC;
+  --el-color-primary-light-8: #FDF1D2;
+  --el-color-primary-light-9: #FDF6E3;
+  --el-color-primary-dark-2: #DA9A10;
+  --el-border-radius-base: 8px;
+}
